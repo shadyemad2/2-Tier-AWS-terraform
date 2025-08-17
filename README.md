@@ -106,7 +106,6 @@ Edit `variables.tf` or use `terraform.tfvars` to customize:
 <img width="1824" height="787" alt="alb" src="https://github.com/user-attachments/assets/f79c800f-924b-4b20-8f4c-cd128b5c8cbb" />
 
 **Target Group**
-<img width="1533" height="724" alt="targetgroup" src="https://github.com/user-attachments/assets/51a17abe-1a21-4796-b2b1-167ce6daadf6" />
 <img width="1533" height="724" alt="targetgroup" src="https://github.com/user-attachments/assets/64bb2cd3-50ee-4108-8a7e-67c4afd13ea6" />
 
 **RDS**
