@@ -1,0 +1,25 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive vars
+terraform.tfvars
+*.auto.tfvars
+*.tfvars
+
+# Local config
+.terraformrc
+terraform.rc
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
